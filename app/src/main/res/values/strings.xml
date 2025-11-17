@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Zakat Gold Calculator</string>
+
+    <!-- labels -->
+    <string name="labelWeight">Gold weight (grams):</string>
+    <string name="labelPrice">Current Gold Price (RM per gram):</string>
+    <string name="labelType">Type of Gold:</string>
+    <string name="keepType">Keep (85g)</string>
+    <string name="wearType">Wear (200g)</string>
+    <string name="btnCalculate">Calculate</string>
+    <string name="btnReset">Reset</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_about">About</string>
+    <string name="share_text">Check out my Zakat Gold Calculator: %1$s</string>
+    <string name="github_url">https://github.com/batrisyabatrisya/Zakat-Gold-Calculator.git</string>
+
+    <!-- outputs -->
+    <string name="outTotalValue">Total Gold Value</string>
+    <string name="outPayValue">Zakat Payable Value</string>
+    <string name="outTotalZakat">Total Zakat (2.5%)</string>
+    <string name="currency_rm">RM %1$.2f</string>
+
+    <!-- my detail -->
+    <string name="about_label">About</string>
+    <string name="about_developers">Nurin Batrisya binti Ahmad Gunawan\n2023699636\nCS2405B\nCopyright &#169;</string>
+    <string name="btn_github">Visit GitHub</string>
+
+</resources>
